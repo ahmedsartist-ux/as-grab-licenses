@@ -1,6 +1,10 @@
 {
   "licenses" : [
     {
+      "h" : "5F1E44AF9C2CE847",
+      "s" : "active"
+    },
+    {
       "exp" : "2026-11-30",
       "h" : "C1A0DE0000000001",
       "s" : "revoked"
